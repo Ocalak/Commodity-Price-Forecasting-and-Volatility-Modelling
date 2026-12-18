@@ -2,8 +2,7 @@
 
 Time-series econometrics in R for natural gas, oil and coal. The project fits ARMA–GARCH models, produces rolling one-step-ahead probabilistic forecasts, benchmarks them against an AR(1) model with the Continuous Ranked Probability Score (CRPS), backtests 5% quantile forecasts, and models cross-commodity dependence with copulas evaluated by the energy score.
 
-![R](https://img.shields.io/badge/language-R-276DC3)
-![Topic](https://img.shields.io/badge/topic-volatility%20modelling%20%26%20probabilistic%20forecasting-blue)
+**Project focus:** probabilistic forecasting, volatility modelling and out-of-sample evaluation in R.
 
 ---
 
